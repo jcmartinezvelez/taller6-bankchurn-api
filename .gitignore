@@ -1,0 +1,7 @@
+.tox/
+__pycache__/
+.pytest_cache/
+.venv/
+env-api/
+.DS_Store
+bankchurn-api.zip
